@@ -1,0 +1,7 @@
+# Materiais de referência locais (mantidos no PC, fora do deploy no Netlify)
+referencias/
+
+# Arquivos temporários de sistema
+.DS_Store
+Thumbs.db
+desktop.ini
